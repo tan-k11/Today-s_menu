@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>GlassCook — My Recipes</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body class="light">
+    <nav class="nav">
+      <div class="nav-left">
+        <a href="../index.html" class="brand">GlassCook</a>
+      </div>
+      <div class="nav-center">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="search.html" class="nav-link">Search</a>
+        <a href="my-recipes.html" class="nav-link active">My Recipes</a>
+        <a href="community.html" class="nav-link">Community</a>
+        <a href="profile.html" class="nav-link">Profile</a>
+      </div>
+      <div class="nav-right">
+        <button id="modeToggle" class="glass-btn small">🌙</button>
+      </div>
+    </nav>
+
+    <main class="container">
+      <header class="glass-panel header-panel">
+        <h1>Your Kitchen Creations</h1>
+        <button id="addRecipeBtn" class="glass-btn">+ Upload Recipe</button>
+      </header>
+
+      <section>
+        <h2>My Uploaded Recipes</h2>
+        <div id="myRecipesGrid" class="grid"></div>
+      </section>
+
+      <section>
+        <h2>Starred Recipes</h2>
+        <div id="starredGrid" class="grid"></div>
+      </section>
+    </main>
+
+    <!-- add-recipe modal -->
+    <div id="addRecipeModal" class="modal hidden" tabindex="-1">
+      <div class="modal-backdrop"></div>
+      <div class="modal-panel glass-panel">
+        <button id="addModalClose" class="close">✕</button>
+        <div class="form">
+          <h3>Add a Recipe</h3>
+          <input id="newTitle" placeholder="Recipe title" />
+          <input id="newImage" placeholder="Image URL (optional)" />
+          <textarea
+            id="newIngredients"
+            placeholder="Comma-separated ingredients"
+          ></textarea>
+          <textarea id="newSteps" placeholder="Steps (one per line)"></textarea>
+          <div class="row">
+            <input id="newTime" placeholder="Time (e.g. 30 mins)" />
+            <select id="newDifficulty">
+              <option>Easy</option>
+              <option>Medium</option>
+              <option>Hard</option>
+            </select>
+          </div>
+          <div class="row">
+            <button id="saveRecipe" class="cta">Save Recipe</button>
+            <button id="cancelRecipe" class="glass-btn">Cancel</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal" class="modal hidden" tabindex="-1">
+      <div class="modal-backdrop"></div>
+      <div class="modal-panel glass-panel">
+        <button id="modalClose" class="close">✕</button>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>

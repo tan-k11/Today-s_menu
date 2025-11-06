@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>GlassCook — Community</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body class="light">
+    <nav class="nav">
+      <div class="nav-left">
+        <a href="../index.html" class="brand">GlassCook</a>
+      </div>
+      <div class="nav-center">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="search.html" class="nav-link">Search</a>
+        <a href="my-recipes.html" class="nav-link">My Recipes</a>
+        <a href="community.html" class="nav-link active">Community</a>
+        <a href="profile.html" class="nav-link">Profile</a>
+      </div>
+      <div class="nav-right">
+        <button id="modeToggle" class="glass-btn small">🌙</button>
+      </div>
+    </nav>
+
+    <main class="container">
+      <section class="glass-panel">
+        <h2>Tip of the Day</h2>
+        <div id="tipOfDay" class="tip-card glass-panel muted"></div>
+      </section>
+
+      <section>
+        <h2>Tips & Tricks</h2>
+        <div id="tipsGrid" class="grid"></div>
+        <button id="addTipBtn" class="cta floating">Add Tip</button>
+      </section>
+
+      <section>
+        <h2>Global Chat</h2>
+        <div class="chat glass-panel" id="globalChat">
+          <div id="chatMessages" class="chat-messages"></div>
+          <div class="chat-input">
+            <input id="chatBox" placeholder="Write a message..." />
+            <button id="sendChat" class="glass-btn">Send</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Add Tip modal -->
+    <div id="addTipModal" class="modal hidden" tabindex="-1">
+      <div class="modal-backdrop"></div>
+      <div class="modal-panel glass-panel">
+        <button id="addTipClose" class="close">✕</button>
+        <h3>Add a Tip</h3>
+        <textarea id="tipText" placeholder="Short cooking hack"></textarea>
+        <div class="row">
+          <button id="saveTip" class="cta">Save Tip</button>
+          <button id="cancelTip" class="glass-btn">Cancel</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal" class="modal hidden" tabindex="-1">
+      <div class="modal-backdrop"></div>
+      <div class="modal-panel glass-panel">
+        <button id="modalClose" class="close">✕</button>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>

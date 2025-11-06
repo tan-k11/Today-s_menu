@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>GlassCook — Home</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="light">
+    <nav class="nav">
+      <div class="nav-left">
+        <a href="index.html" class="brand">GlassCook</a>
+      </div>
+      <div class="nav-center">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="pages/search.html" class="nav-link">Search</a>
+        <a href="pages/my-recipes.html" class="nav-link">My Recipes</a>
+        <a href="pages/community.html" class="nav-link">Community</a>
+        <a href="pages/profile.html" class="nav-link">Profile</a>
+      </div>
+      <div class="nav-right">
+        <button id="modeToggle" class="glass-btn small">🌙</button>
+      </div>
+    </nav>
+
+    <main class="container">
+      <!-- Hero -->
+      <section class="hero glass-panel">
+        <h1>What's on your mind today?</h1>
+        <p class="muted">
+          Type ingredients and we'll suggest delicious recipes.
+        </p>
+
+        <div id="ingredientInputWrap" class="ingredient-input-wrap">
+          <ul id="ingredients" class="ingredients-list"></ul>
+          <input
+            id="ingredientInput"
+            class="ingredient-input"
+            placeholder="Type an ingredient and press Enter (e.g. tomato, basil)"
+          />
+          <button id="findBtn" class="cta">Find My Recipes</button>
+        </div>
+
+        <div class="hero-visuals">
+          <div class="float float-1">🥄</div>
+          <div class="float float-2">🥕</div>
+          <div class="float float-3">🍋</div>
+        </div>
+      </section>
+
+      <!-- Dish Suggestions -->
+      <section id="suggestions" class="section">
+        <h2>Dish Suggestions</h2>
+        <div id="suggestionGrid" class="grid"></div>
+      </section>
+
+      <!-- Explore More horizontal gallery -->
+      <section class="section">
+        <h2>Explore More</h2>
+        <div id="exploreGallery" class="horizontal-gallery"></div>
+      </section>
+    </main>
+
+    <!-- Recipe modal -->
+    <div id="modal" class="modal hidden" tabindex="-1">
+      <div class="modal-backdrop"></div>
+      <div class="modal-panel glass-panel">
+        <button id="modalClose" class="close">✕</button>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
